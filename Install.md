@@ -4,13 +4,13 @@ Install python from [python.org](https://www.python.org/downloads/)
 
 Make sure you add Python to PATH
 
-![PythonPath](/doc_asset/python.png)
+![python](/doc_asset/python.png)
 
 ### Step 2: Get Files Ready
 
 Download repo as .zip
 
-![PythonPath](/doc_asset/zip.png)
+![zip](/doc_asset/zip.png)
 
 * Move zip to its permanent home
 
