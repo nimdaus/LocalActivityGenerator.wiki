@@ -18,7 +18,7 @@ Download repo as .zip
 
 * Unpack zip
 
-* Unpack 7zip in Binary Folder (DM for password)
+* Unpack 7zip in Binary Folder (MSG me for password)
 
 ### Step 3: Prep Python
 
