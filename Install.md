@@ -4,13 +4,13 @@ Install python from [python.org](https://www.python.org/downloads/)
 
 Make sure you add Python to PATH
 
-![python](/doc_asset/python.png)
+![python](https://github.com/nimdaus/LocalActivityGenerator/raw/main/doc_asset/python.png){:height="128px" width="128px"}
 
 ### Step 2: Get Files Ready
 
 Download repo as .zip
 
-![zip](/doc_asset/zip.png)
+![zip](https://github.com/nimdaus/LocalActivityGenerator/raw/main/doc_asset/zip.png){:height="128px" width="128px"}
 
 * Move zip to its permanent home
 
