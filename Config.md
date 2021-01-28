@@ -1,10 +1,10 @@
 Just change the following values in config.json
 
-`number_of_change_profiles": 4`
+`"number_of_change_profiles": 4`
 
-`change_every_x_hours": 4`
+`"change_every_x_hours": 4`
 
-`min_cpu_load_%": 10`
+`"min_cpu_load_%": 10`
 
 `"max_cpu_load_%": 40`
 
