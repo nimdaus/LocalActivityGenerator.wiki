@@ -30,7 +30,7 @@ Download repo as .zip
 
 * `cd` into unpacked `.zip` directory from **Step 2**
 
-* Execute `python -m pip install requirements.txt`
+* Execute `python -m pip install -r requirements.txt`
 
 ### Step 4: RUN!
 
